@@ -241,9 +241,19 @@
    * 3. Store (localStorage with in-memory fallback, JSON values)
    * ------------------------------------------------------------------ */
   var memStore = {};
-  var lsOK = (function () {
-    try { var k = STORE_NS + '__t'; localStorage.setItem(k, '1'); localStorage.removeItem(k); return true; }
-    catch (e) { return false; }
+  /* 17 Dec: one tablet serves many pupils, so nothing is kept between visits. Every page load
+   * (refresh or a new visit) starts from the beginning: progress lives in memory only, and any
+   * progress an older version saved on this device is wiped here. */
+  var lsOK = false;
+  (function () {
+    try {
+      var ks = [];
+      for (var i = 0; i < localStorage.length; i++) {
+        var k = localStorage.key(i);
+        if (k && k.indexOf(STORE_NS) === 0) ks.push(k);
+      }
+      ks.forEach(function (k) { localStorage.removeItem(k); });
+    } catch (e) { /* storage blocked: nothing to wipe */ }
   })();
   var store = {
     get: function (key, dflt) {
