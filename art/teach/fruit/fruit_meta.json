@@ -1,0 +1,43 @@
+{
+ "kimri": {
+  "ref_date_px": [
+   0.55,
+   0.6353
+  ],
+  "ref_date_len_cm": 2.6,
+  "px_per_cm": 12.23,
+  "image_w": 1600,
+  "image_h": 1000
+ },
+ "khalal": {
+  "ref_date_px": [
+   0.5531,
+   0.6446
+  ],
+  "ref_date_len_cm": 4.3,
+  "px_per_cm": 12.24,
+  "image_w": 1600,
+  "image_h": 1000
+ },
+ "rutab": {
+  "ref_date_px": [
+   0.5529,
+   0.644
+  ],
+  "ref_date_len_cm": 4.2,
+  "px_per_cm": 12.24,
+  "image_w": 1600,
+  "image_h": 1000
+ },
+ "tamr": {
+  "ref_date_px": [
+   0.5519,
+   0.6411
+  ],
+  "ref_date_len_cm": 3.6,
+  "px_per_cm": 12.24,
+  "image_w": 1600,
+  "image_h": 1000
+ },
+ "_note": "ref_date_px = centre of one front date as a fraction of the image (x from left, y from top); px_per_cm = vertical cm at that date's depth, at image_w. For the HTML ruler beside the date."
+}
