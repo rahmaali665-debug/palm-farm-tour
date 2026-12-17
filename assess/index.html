@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>تقويم المسار الثالث: مع مزارع النخيل في البحرين</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app" id="app">
+
+  <!-- ١) الغلاف -->
+  <section class="screen" id="cover">
+    <div class="cover-bg"></div>
+    <div class="logos">
+      <img src="img/logo_uob.png" alt="جامعة البحرين">
+      <img src="img/logo_moe.png" alt="وزارة التربية والتعليم">
+      <img src="img/logo_btc-ansari.png" alt="كلية محمد جابر الأنصاري للمعلمين">
+    </div>
+    <div class="title-plaque"><h1>تقويم المسار الثالث:<br><span>مع مزارع النخيل في البحرين</span></h1></div>
+    <div class="sub-pill">العلوم - الصف الثالث الابتدائي</div>
+    <div class="levels">
+      <div class="lvl-badge"><div class="hex">١</div><b>المستوى الأول</b><small>سؤالان بالصور</small></div>
+      <div class="lvl-badge"><div class="hex">٢</div><b>المستوى الثاني</b><small>صح أو خطأ، وترتيب</small></div>
+      <div class="lvl-badge"><div class="hex">٣</div><b>المستوى الثالث</b><small>موقف</small></div>
+    </div>
+    <button class="btn leaf big" id="btnCover" type="button">ابدأ</button>
+    <div class="credit">إعداد: علي حسين آل رحمة</div>
+  </section>
+
+  <!-- ٢) التعليمات -->
+  <section class="screen hidden" id="instr">
+    <div class="wrap">
+      <div class="headbar">
+        <div class="hex">؟</div>
+        <div class="ttl"><b>تعليمات التقويم</b><small>عزيزي التلميذ: اقرأ التعليمات جيدًا قبل أن تبدأ</small></div>
+      </div>
+      <div class="panel">
+        <ol class="steps">
+          <li><span class="hex">١</span>في التقويم ٥ أسئلة على ٣ مستويات، ولكل سؤال درجة واحدة.</li>
+          <li><span class="hex">٢</span>اقرأ كل سؤال جيدًا، ثم اضغط على إجابة واحدة، أو اسحب البطاقات إلى أماكنها.</li>
+          <li><span class="hex">٣</span>لكل سؤال محاولة واحدة، وتظهر لك تغذية راجعة فورية بعد الإجابة.</li>
+          <li><span class="hex">٤</span>زمن التقويم ٥ دقائق، ويبدأ الوقت عندما تضغط على «ابدأ التقويم».</li>
+          <li><span class="hex">٥</span>تنجح إذا حصلت على ٤ من ٥ أو أكثر.</li>
+        </ol>
+      </div>
+      <div class="panel honey">
+        <div class="form-row">
+          <div class="field" id="fName">
+            <label for="inName">اسمي <em>*</em></label>
+            <input id="inName" type="text" autocomplete="off" maxlength="40" placeholder="اكتب اسمك هنا">
+          </div>
+          <div class="field" id="fClass">
+            <label for="inClass">الصف/الشعبة <small>(اختياري)</small></label>
+            <input id="inClass" type="text" autocomplete="off" maxlength="20" placeholder="مثل: ٣/٢">
+          </div>
+        </div>
+        <p class="err-msg" id="nameErr" aria-live="polite"></p>
+        <div class="btn-row"><button class="btn leaf big" id="btnStart" type="button">ابدأ التقويم</button></div>
+      </div>
+      <div class="guide">
+        <img src="img/guide_palm.png" alt="">
+        <div class="bubble">اكتب اسمك، ثم اضغط على «ابدأ التقويم». بالتوفيق يا بطل!</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ٣) الأسئلة -->
+  <section class="screen hidden" id="quiz">
+    <div class="wrap">
+      <div class="headbar">
+        <div class="hex" id="qNum">١</div>
+        <div class="ttl"><b id="qOf">السؤال ١ من ٥</b><small id="qLevel">المستوى الأول</small></div>
+        <div class="progress" id="qDots"></div>
+        <div class="timer" id="timer" role="timer" aria-label="الوقت المتبقي">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 9v4l3 2M9 2h6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          <bdi dir="ltr" id="timerTxt">٥:٠٠</bdi>
+        </div>
+      </div>
+      <div class="panel q-card" id="qCard"></div>
+    </div>
+  </section>
+
+  <!-- ٤) النتيجة -->
+  <section class="screen hidden" id="result">
+    <div class="wrap" id="resWrap"></div>
+  </section>
+
+  <!-- عرض تصميم التقويم للمعلم (?teacher=1) -->
+  <section class="screen hidden" id="teacher">
+    <div class="wrap" id="tWrap"></div>
+  </section>
+</div>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
