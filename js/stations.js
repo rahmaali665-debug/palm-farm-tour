@@ -448,10 +448,10 @@
    *  H3 «تقويم العذق»: fruit stages, when each appears (row 2, the main complaint)
    * ==================================================================== */
   var STAGES = [
-    { k: 'kimri', name: 'الكمريّ', season: 'الربيع', months: 'أبريل–مايو', sky: 'spring',
+    { k: 'kimri', name: 'الخلال', season: 'الربيع', months: 'أبريل–مايو', sky: 'spring',
       color: 'أخضر', size: 'صغير', feel: 'صلب', taste: 'مرّ، لا يؤكل', cm: 2.6,
       line: 'fr01', sq: 'fr11', q: 'fr21' },
-    { k: 'khalal', name: 'الخلال', season: 'أوّل الصيف', months: 'مايو–يونيو', sky: 'early',
+    { k: 'khalal', name: 'البسر', season: 'أوّل الصيف', months: 'مايو–يونيو', sky: 'early',
       color: 'أصفر أو أحمر', size: 'كبير', feel: 'مقرمش', taste: 'حلو قليلًا', cm: 4.3,
       line: 'fr02', sq: 'fr12', q: 'fr22' },
     { k: 'rutab', name: 'الرطب', season: 'وسط الصيف', months: 'يونيو–أغسطس', sky: 'mid', pick: true,

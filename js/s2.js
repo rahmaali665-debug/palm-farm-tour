@@ -85,7 +85,7 @@
   var CARDS = {
     female_palm: { img: 'teach/cards/ev_female.png', fb: 'cards/female_palm_card.png', name: 'نخلة أنثى', text: 'النخلة الأنثى تحمل التمر في عذوق تتدلى تحت سعفها.' },
     male_palm:   { img: 'teach/cards/ev_male.png', fb: 'cards/male_palm_card.png', name: 'نخلة ذكر', text: 'النخلة الذكر لا تحمل تمرًا. طلع الأنثى طويل نحيف، وطلع الذكر قصير عريض.' },
-    fruit_bunch: { img: 'teach/cards/ev_stages.png', fb: 'dates/rutab.png', name: 'مراحل الثمرة', text: 'الكمري ← الخلال ← الرطب ← التمر؛ يقطف المزارع الرطب في وسط الصيف.' },
+    fruit_bunch: { img: 'teach/cards/ev_stages.png', fb: 'dates/rutab.png', name: 'مراحل الثمرة', text: 'الخلال ← البسر ← الرطب ← التمر؛ يقطف المزارع الرطب في وسط الصيف.' },
     offshoots:   { img: 'teach/cards/ev_offshoot.png', fb: 'cards/offshoot_card.png', name: 'الفسائل', text: 'الفسائل نخلات صغيرة متصلة بقاعدة جذع النخلة الأم؛ يزرعها المزارع فتصير نخلة مثل أمها.' },
     needs_water: { img: 'teach/cards/ev_needs.png', fb: 'cards/palm_card.png', name: 'حاجات النخلة', text: 'تحتاج النخلة إلى الشمس والحر، وإلى ماء كثير يصل إلى جذورها، وتنمو في التربة الرملية، وتتحمل ملوحة التربة.' },
     crafts:      { img: 'teach/cards/ev_uses.png', fb: 'cards/crafts_card.png', name: 'فوائد النخلة', text: 'نأكل الرطب والتمر، ونصنع من الخوص السلال والحصير، ومن الجريد العريش.' }

@@ -4,7 +4,7 @@
    (no season chip: it would give the order away). A wrong drop speaks that picture's line.
    Flow (self-learning, every target guided one at a time: ring + arrow + Gigi line):
      1. w08 «… رتّب صور مراحل ثمرة النخلة: اسحب كل صورة إلى الخانة المضيئة …»
-        4 picture cards in a shuffled pool (الرطب، التمر، الكمري، الخلال)
+        4 picture cards in a shuffled pool (الرطب، التمر، الخلال، البسر)
         4 slots ١→٤ in a row (RTL: first stage on the right, arrows ←)
      2. only the NEXT slot glows and gets the ring + arrow; the remaining cards
         stay active (guide keep) so the pupil chooses which picture comes next.
@@ -76,8 +76,8 @@
 
   /* stages in the right order (slot 0 = first stage, on the right in RTL) */
   var STAGES = [
-    { k: 'kimri',  name: 'الكمري' },
-    { k: 'khalal', name: 'الخلال' },
+    { k: 'kimri',  name: 'الخلال' },
+    { k: 'khalal', name: 'البسر' },
     { k: 'rutab',  name: 'الرطب' },
     { k: 'tamr',   name: 'التمر' }
   ];

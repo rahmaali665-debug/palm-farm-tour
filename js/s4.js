@@ -18,15 +18,15 @@
      Index 1 is the right one. Each card shows two picture rows: where the new palm comes from,
      and when the farmer picks. */
   var SOLS = [
-    { text: 'يأخذ الفسائل من نخلة ذكر، ويقطف الرطب قبل الخلال.', right: false, why: 's4a',
+    { text: 'يأخذ الفسائل من نخلة ذكر، ويقطف الرطب قبل البسر.', right: false, why: 's4a',
       rows: [{ imgs: [['cards/male_palm_card.png', 'نخلة ذكر']], cap: 'الفسائل من نخلة ذكر' },
-             { imgs: [['dates/rutab.png', 'الرطب'], ['dates/khalal.png', 'الخلال']], cap: 'يقطف الرطب قبل الخلال' }] },
-    { text: 'يأخذ الفسائل من نخلة أنثى، ويقطف الرطب بعد الخلال.', right: true,
+             { imgs: [['dates/rutab.png', 'الرطب'], ['dates/khalal.png', 'البسر']], cap: 'يقطف الرطب قبل البسر' }] },
+    { text: 'يأخذ الفسائل من نخلة أنثى، ويقطف الرطب بعد البسر.', right: true,
       rows: [{ imgs: [['cards/female_palm_card.png', 'نخلة أنثى تحمل التمر']], cap: 'الفسائل من نخلة أنثى' },
-             { imgs: [['dates/khalal.png', 'الخلال'], ['dates/rutab.png', 'الرطب']], cap: 'يقطف الرطب بعد الخلال' }] },
-    { text: 'يزرع نواة تمر، ويقطف الثمرة وهي كمري.', right: false, why: 's4c',
+             { imgs: [['dates/khalal.png', 'البسر'], ['dates/rutab.png', 'الرطب']], cap: 'يقطف الرطب بعد البسر' }] },
+    { text: 'يزرع نواة تمر، ويقطف الثمرة وهي خلال.', right: false, why: 's4c',
       rows: [{ imgs: [['dates/tamr.png', 'تمر']], cap: 'يزرع نواة تمر' },
-             { imgs: [['dates/kimri.png', 'الكمري']], cap: 'يقطف الثمرة وهي كمري' }] }
+             { imgs: [['dates/kimri.png', 'الخلال']], cap: 'يقطف الثمرة وهي خلال' }] }
   ];
   var RIGHT = 1;
 
@@ -132,7 +132,7 @@
       /* side panel: «فرضيتك» (or «الحل الصحيح» when s1 left no hypothesis) + verdict + «التالي» */
       var VERDICT = hyp ? (hyp.right ? 'فرضيتك تطابق الحل، والأدلة تؤكدها.'
                                : 'فرضيتك تختلف عن الحل، والأدلة دلّتك على الحل الصحيح.') : '';
-      var WHY = 'الفسيلة تصير نخلة أنثى مثل أمها فتحمل التمر، والرطب يأتي بعد الخلال.';
+      var WHY = 'الفسيلة تصير نخلة أنثى مثل أمها فتحمل التمر، والرطب يأتي بعد البسر.';
       /* text is set from the start (hidden) so the portrait panel never changes height */
       var verdict = hyp ? h('div', { class: 's4-verdict', 'aria-live': 'polite', text: VERDICT }) : null;
       var why = h('div', { class: 's4-why', text: WHY });

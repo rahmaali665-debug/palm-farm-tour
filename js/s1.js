@@ -19,12 +19,12 @@
     /* a = the planting picture, b = the picking picture(s) in reading order (RTL: first one on the right,
        '←' between them), the same pictures as the matching solution rows of step ٤. Each picture has a
        small text tag under it, so the pupil does not have to read tiny details (flowers, fruit colour). */
-    { t: 'يأخذ الفسائل من نخلة ذكر، ويقطف الرطب قبل الخلال.', a: ['cards/male_palm_card.png', 'نخلة ذكر'],
-      b: [['dates/rutab.png', 'رطب'], ['dates/khalal.png', 'خلال']] },
-    { t: 'يأخذ الفسائل من نخلة أنثى، ويقطف الرطب بعد الخلال.', a: ['cards/female_palm_card.png', 'نخلة أنثى'],
-      b: [['dates/khalal.png', 'خلال'], ['dates/rutab.png', 'رطب']] },
-    { t: 'يزرع نواة تمر، ويقطف الثمرة وهي كمري.', a: [null, 'نواة تمر'],
-      b: [['dates/kimri.png', 'كمري']] }
+    { t: 'يأخذ الفسائل من نخلة ذكر، ويقطف الرطب قبل البسر.', a: ['cards/male_palm_card.png', 'نخلة ذكر'],
+      b: [['dates/rutab.png', 'رطب'], ['dates/khalal.png', 'بسر']] },
+    { t: 'يأخذ الفسائل من نخلة أنثى، ويقطف الرطب بعد البسر.', a: ['cards/female_palm_card.png', 'نخلة أنثى'],
+      b: [['dates/khalal.png', 'بسر'], ['dates/rutab.png', 'رطب']] },
+    { t: 'يزرع نواة تمر، ويقطف الثمرة وهي خلال.', a: [null, 'نواة تمر'],
+      b: [['dates/kimri.png', 'خلال']] }
   ];
 
   /* a date seed (نواة): no seed render exists in art/ yet, so it is drawn here as an SVG —

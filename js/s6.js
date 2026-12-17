@@ -76,7 +76,7 @@
     { img: 'cards/female_palm_card.png', html: '<b>النخلة الأنثى</b> تحمل التمر.' },
     { img: 'cards/offshoot_card.png',    html: 'يأخذ المزارع <b>الفسائل</b> من النخلة الأنثى.' },
     { img: 'teach/cards/ev_needs.png', fb: 'cards/palm_card.png', cls: 'needs', html: 'تحتاج النخلة إلى <b>الشمس</b> و<b>ماء كثير</b>.' },
-    { img: 'dates/rutab.png',            html: 'يقطف المزارع <b>الرطب</b> بعد <b>الخلال</b>.' }
+    { img: 'dates/rutab.png',            html: 'يقطف المزارع <b>الرطب</b> بعد <b>البسر</b>.' }
   ];
 
   window.SCREENS[6] = {
