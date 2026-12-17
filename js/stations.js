@@ -507,7 +507,7 @@
 
     function fill(s) {
       cName.textContent = s.name;
-      ruler.style.visibility = '';
+      ruler.style.visibility = ''; tbl.style.visibility = '';
       rDate.className = 'p3-date is-' + s.k;
       rDate.style.width = (s.cm * 20) + '%';
       /* the months are on the season strip already; «،» not «·» (that dot reads as the Arabic zero) */
@@ -607,13 +607,20 @@
     /* before the first fruit stage: the spathe (طلع) and pollination, where the fruit begins (enrichment) */
     function talaStep() {
       cName.textContent = 'الطلع';
-      ruler.style.visibility = 'hidden';   /* no date to measure yet */
-      rows.when.textContent = 'الربيع'; rows.when.classList.add('is-on');
-      return k.show(fig, 'sex/spring_female_open.png', 'طلع النخلة الأنثى', 900)
-        .then(function () {
-          var c = k.chip(fig, [50, 10], 'الطلع، ثم التلقيح', 'is-honey');
-          return api.say('fr0t').then(function () { c.remove(); });
+      ruler.style.visibility = 'hidden'; tbl.style.visibility = 'hidden';   /* no date to describe yet */
+      var chip = null;
+      function shot(img, alt, label, line) {
+        return k.show(fig, 'fruit/' + img, alt, 900).then(function () {
+          if (chip) chip.remove();
+          chip = k.chip(fig, [50, 10], label, 'is-honey');
+          cName.textContent = label;
+          return api.say(line);
         });
+      }
+      return shot('tala_open.png', 'طلع النخلة الأنثى مفتوح', 'الطلع', 'fr0t')
+        .then(function () { return shot('tala_pollinate.png', 'يد المزارع تضع شماريخ الذكر في طلع الأنثى', 'التلقيح', 'fr0u'); })
+        .then(function () { return shot('tala_set.png', 'ثمار صغيرة خضراء بعد التلقيح', 'بداية الثمار', 'fr0v'); })
+        .then(function () { if (chip) chip.remove(); });
     }
 
     var tries = 0;
@@ -623,9 +630,9 @@
       var rowEl = h('div', { class: 'p3-st-stagerow' });
       (function () {
         var c0 = h('div', { class: 'p3-st-mini' });
-        k.show(k.fig(c0, 'is-mini'), 'sex/spring_female_open.png', 'الطلع', 300);
-        c0.appendChild(h('b', { text: 'الطلع' }));
-        c0.appendChild(h('small', { text: 'التلقيح' }));
+        k.show(k.fig(c0, 'is-mini'), 'fruit/tala_pollinate.png', 'الطلع', 300);
+        c0.appendChild(h('b', { text: 'الطلع والتلقيح' }));
+        c0.appendChild(h('small', { text: 'الربيع' }));
         rowEl.appendChild(c0);
         rowEl.appendChild(h('span', { class: 'p3-st-arr', text: '←' }));
       })();
